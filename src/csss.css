@@ -1,0 +1,75 @@
+
+.link-box.type02 ul li .ico-instar {background-color: #0c2e86;border-color: #0c2e86;color: #ffffff;}
+.link-box.type02 ul li .ico-instar:after {background: url(/_res/cuk/_share/img/common/ico-btn-link-w.png) no-repeat 0 0 / 100%;}
+.link-box.type02 ul li .ico-instar:before {content: '';width: 24px;height: 24px;background: url(/_res/cuk/_share/img/common/ico-instar-w.png) no-repeat 0 0 / 100%;display: inline-block;margin-right: 9px;}
+.activity-box.type02 > ol > li {border-top: 1px solid #dce3e7;padding-top: 50px;}
+
+@media screen and (max-width: 768px) {
+    .activity-box.type02 > ol > li .link-box > ul {justify-content: center;}
+}
+
+.organ-tree-wrap.depart .organ-tree-box {padding: 60px 15px 40px;border: 1px solid #ccc;border-radius: 8px;}
+.organ-tree-wrap.depart .organ-tree-box > p:nth-child(1) {margin-bottom: 30px;}
+.organ-tree-wrap.depart .organ-tree-box > p {position: relative;margin: 0 auto;padding: 20px 15px;width: 280px;border-radius: 5px;background: #0c2e86;box-sizing: border-box;text-align: center;}
+.organ-tree-wrap.depart .organ-tree-box > p:after {content: '';display: block;position: absolute;top: 100%;left: 50%;width: 1px;height: 550%;background: #d7d7d7;}
+.organ-tree-wrap.depart .organ-tree-box > p > span {display: inline-block;position: relative;font-size: 20px;font-weight: 500;color: #fff;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box {margin: 0 auto;max-width: 795px;min-height: 250px;box-sizing: border-box;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box:after {content: '';display: block;clear: both;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div {display: flex;justify-content: space-between;width: 100%;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul:after {content: '';display: block;clear: both;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li {width: 220px;font-size: 18px;line-height: 24px;text-align: center;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box {margin-top: 0px;width: 50%;overflow: hidden;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box > ul {display: grid;justify-content: end;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box > ul > li > div > ul {text-align: start;background: #f9f9f9;padding: 30px;font-size: 16px;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box > ul > li > div {margin-top: 20px;position: relative;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box > ul > li > div:after {content: '';display: block;position: absolute;top: -20px;left: 50%;width: 1px;height: 20px;background: #d7d7d7;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box ul li span:after {content: '';display: block;position: absolute;top: 50%;left: 100%;width: 100%;height: 1px;background: #d7d7d7;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box .left-box {width: 50%;overflow: hidden;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div:nth-child(2) > ul > li span:after {right: 100%;left: unset;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li > span {display: block;position: relative;margin: 50px 0 0;padding: 14px 10px;background: #61513a;box-sizing: border-box;color: #fff;border-radius: 5px;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li > ul {position: absolute;right: 0;width: 45%;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li > ul:before {content: '';display: block;position: absolute;left: -22%;width: 11%;height: 1px;background: #d7d7d7;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li > ul:after {content: '';display: block;position: absolute;top: 50%;left: -11%;width: 1px;height: calc(100% - 50px);background: #d7d7d7;-webkit-transform: translateY(-50%);transform: translateY(-50%);z-index: -1;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li > ul li {position: relative;margin: 0 0 15px;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li > ul li:before {content: '';display: block;position: absolute;top: 50%;left: 0;width: 11%;height: 1px;background: #d7d7d7;-webkit-transform: translateX(-100%);transform: translateX(-100%);z-index: -1;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li > ul li:last-of-type {margin: 0;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li > ul li span {display: block;padding: 12px 10px;background: #fff;border: 1px solid #d7d7d7;box-sizing: border-box;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box {margin: 0 auto;max-width: 1280px;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul {text-align: justify;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li {display: inline-block;position: relative;margin: 1px 0 0;width: 24%;text-align: center;vertical-align: top;box-sizing: border-box;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li:after {content: '';display: block;position: absolute;top: -51px;left: 50%;width: 1px;height: 51px;background: #d7d7d7;z-index: -1;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > span {display: block;padding: 14px 10px;font-size: 18px;line-height: 23px;color: #fff;border-radius: 5px;background: #6788b3;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > span:nth-child(2) {margin-top: 21px;position: relative;background: #777777;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > span:nth-child(2):after {content: '';display: block;position: absolute;top: -21px;left: 50%;width: 1px;height: 21px;background: #d7d7d7;z-index: -1;}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div:nth-child(1) > ul:nth-child(3) {margin: 70px 0 50px}
+.organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div:nth-child(1) > ul > li:nth-child(1) {margin-top: 129px}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul:first-child:before {content: '';display: block;margin: 0 auto;width: 76.1%;height: 1px;background: #d7d7d7;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul:first-child {margin: 50px 0 0;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul:first-child > li {margin-top: 50px;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > div > ul:after {content: '';display: block;position: absolute;top: -20px;left: 50%;width: 1px;height: 20px;background: #d7d7d7;z-index: -1;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > div > ul {text-align: start;background: #f9f9f9;padding: 30px;font-size: 16px;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > div {margin-top: 15px;position: relative;}
+.organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul:after {content: '';display: inline-block;width: 100%;}
+
+@media screen and (max-width: 768px) {
+    .organ-tree-wrap.depart .organ-tree-box {padding: 45px 15px 30px;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box > ul {display: block;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul:first-child:before, 
+    .organ-tree-wrap.depart .organ-tree-box .tree-top-box .left-box {display: none}
+    .organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box {width: 100%;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li {width: 100%;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div:nth-child(1) > ul > li {width: 100%;font-size: 16px;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div:nth-child(2) > ul > li span:after {right: 100%;left: unset;width: 3.4%;}
+    .organ-tree-wrap.depart .organ-tree-box > p:after {top: 50%;left: -3.6%;width: 1px;height: 2001%;}
+    .organ-tree-wrap.depart .organ-tree-box > p:before {content: '';display: block;position: absolute;top: 50%;left: -3.4%;width: 3.4%;height: 1px;background: #d7d7d7;}
+    .organ-tree-wrap.depart .organ-tree-box > p {width: 100%;width: 95%;float: right;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-top-box > div > div > ul > li {width: 95%;float: right;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li {width: 92%;float: right;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li:after {top: 25px;left: -7%;width: 7%;height: 1px;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul:first-child > li {margin-top: 35px;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul:first-child, 
+    .organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > div {margin-top: 9px;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > span:nth-child(2) {margin-top: 12px;}
+    .organ-tree-wrap.depart .organ-tree-box .tree-top-box .right-box > ul > li > div > ul, 
+    .organ-tree-wrap.depart .organ-tree-box .tree-bottom-box > ul > li > div > ul {padding: 25px 20px;}
+}

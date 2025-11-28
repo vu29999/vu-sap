@@ -1,0 +1,83 @@
+{
+  "common": {
+    "brand": {
+      "name": "SAPJOY"
+    },
+    "menu": {
+      "ESG_news": "ESG News",
+      "ESG_to_go": "ESG TO GO",
+      "about_us": "About Us",
+      "button_main": "상담 예약 및 문의",
+      "sir": "님"
+    },
+    "messenge": {
+      "login_required": "로그인 후 이용 가능합니다.",
+      "login_required_content": "로그인 하시겠습니까?"
+    },
+    "button": {
+      "get_advice": "상담하기",
+      "login": "로그인",
+      "logout": "로그아웃",
+      "signup": "회원가입",
+      "cancel": "취소",
+      "confirm": "확인",
+      "save": "저장",
+      "edit": "수정",
+      "delete": "삭제",
+      "back": "뒤로",
+      "next": "다음",
+      "previous": "이전",
+      "close": "닫기",
+      "see_more": "더보기",
+      "learn_more": "더 알아보기",
+      "see_detail": "자세히 보기",
+      "new_tab": "새창열림",
+      "go_to": "바로가기",
+      "send_mail": "이메일보내기",
+      "tel": "전화걸기",
+      "sort_by_number_of_views": "조회수순",
+      "sort_by_latest": "최신순",
+      "no_option_sort": "정렬 옵션이 없습니다.",
+      "latest": "최신순",
+      "all": "국내",
+      "international": "해외",
+      "total": "Total",
+      "count": "건",
+      "filter": {
+        "menu": "Menu",
+        "dog": "개",
+        "activity_period": "활동기간",
+        "amount_range": "금액"
+      },
+      "share": "공유하기",
+      "list": "리스트",
+      "remove": "삭제",
+      "previous_post": "이전글",
+      "next_post": "다음글",
+      "home": "홈으로 이동하기",
+      "no": "아니오",
+      "yes": "예",
+      "date_placeholder": "연.월.일",
+      "min_amount_placeholder": "최저 금액 입력",
+      "max_amount_placeholder": "최고 금액 입력"
+    },
+    "placeholder": {
+      "search": "검색...",
+      "email": "이메일을 입력하세요",
+      "password": "비밀번호를 입력하세요",
+      "name": "이름을 입력하세요"
+    },
+    "validation": {
+      "required": "필수 입력 항목입니다",
+      "email": "올바른 이메일 주소를 입력하세요",
+      "password": "비밀번호는 최소 8자 이상이어야 합니다",
+      "confirm_password": "비밀번호가 일치하지 않습니다"
+    },
+    "status": {
+      "loading": "로딩 중...",
+      "success": "성공",
+      "error": "오류",
+      "no_data": "데이터가 없습니다"
+    }
+  }
+}
